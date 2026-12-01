@@ -181,7 +181,17 @@ Para verificar los componentes:
 
 ## 14. Declaración de uso de inteligencia artificial
 
-Se utilizó ChatGPT (OpenAI, modelo GPT-6, 1 de diciembre de 2026) como herramienta de apoyo durante el desarrollo del proyecto. Su uso incluyó orientación técnica, explicación de comandos, diagnóstico de errores, interpretación de resultados y revisión de la documentación.
+Durante el desarrollo de este proyecto utilicé ChatGPT (OpenAI, GPT-6) como apoyo para resolver dudas técnicas, entender algunos comandos, revisar errores y mejorar la documentación.
 
-El estudiante ejecutó los comandos en AWS Academy y verificó sus resultados. Las recomendaciones de la herramienta fueron revisadas antes de aplicarse. El análisis personal, las conclusiones y las reflexiones académicas son responsabilidad y autoría del estudiante.
+Las instrucciones y sugerencias se revisaron antes de aplicarlas, y los comandos se ejecutaron y comprobaron directamente en AWS Academy. La implementación, las decisiones tomadas y las conclusiones del trabajo corresponden al estudiante.
+
+## 15. Conclusión
+
+Este proyecto permitió aprender a implementar y monitorear una arquitectura de microservicios en AWS con Kubernetes y herramientas como Istio, Prometheus y Kiali que antes no conocía.
+
+Un aprendizaje importante fue entender que la implementación no termina solo con desplegar los servicios y comprobar que funcionen. También es necesario observar cómo se comunican, revisar el tráfico y detectar posibles problemas en la infraestructura.
+
+Durante el desarrollo surgieron dificultades con la configuración de los servicios y los permisos disponibles en AWS Academy. También se comprendió que las limitaciones de permisos pueden afectar directamente las herramientas que se pueden implementar. En particular, no se pudo completar la configuración de CloudWatch Container Insights, por lo que esa parte quedó pendiente.
+
+En general, este proyecto reforzó conocimientos sobre AWS, Kubernetes, redes, observabilidad y administración de recursos en la nube. También ayudó a comprender la importancia de documentar los procedimientos y verificar la eliminación de los recursos usados para evitar costos innecesarios.
 
