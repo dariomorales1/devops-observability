@@ -107,9 +107,12 @@ La carpeta `evidencias/` está organizada según los criterios de evaluación:
 
 ## 10. Limpieza de recursos
 
-Al finalizar las pruebas se deben eliminar los recursos creados para evitar costos innecesarios. La limpieza debe contemplar el clúster EKS, los nodos, los balanceadores de carga y los recursos asociados.
 
-La eliminación debe verificarse en AWS antes de dar el entorno por cerrado.
+La limpieza del entorno se completó mediante `eksctl delete cluster --wait`. Se confirmó la eliminación del clúster EKS, el grupo de nodos y el plano de control.
+
+Se verificó en AWS que no quedaran clústeres EKS, instancias EC2 asociadas, stacks de CloudFormation relacionados, volúmenes EBS etiquetados con el clúster ni balanceadores de carga ELBv2 o ELB clásicos en `us-east-1`.
+
+Las evidencias del estado anterior y posterior a la limpieza están disponibles en `evidencias/ie6-cleanup/`.
 
 ## 11. Preparación de Amazon EKS
 
@@ -174,4 +177,11 @@ Para verificar los componentes:
 
 - `kubectl get pods -n istio-system`
 - `kubectl get svc -n istio-system`
+
+
+## 14. Declaración de uso de inteligencia artificial
+
+Se utilizó ChatGPT (OpenAI, modelo GPT-6, 1 de diciembre de 2026) como herramienta de apoyo durante el desarrollo del proyecto. Su uso incluyó orientación técnica, explicación de comandos, diagnóstico de errores, interpretación de resultados y revisión de la documentación.
+
+El estudiante ejecutó los comandos en AWS Academy y verificó sus resultados. Las recomendaciones de la herramienta fueron revisadas antes de aplicarse. El análisis personal, las conclusiones y las reflexiones académicas son responsabilidad y autoría del estudiante.
 

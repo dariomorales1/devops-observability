@@ -51,4 +51,14 @@ No se modificaron los roles existentes ni se crearon roles adicionales para inte
 
 ## 7. Limpieza
 
-La eliminación del clúster y la verificación de los recursos asociados quedan pendientes hasta completar el procedimiento de limpieza y registrar las evidencias correspondientes.
+Se eliminó el clúster `devops-observability` mediante `eksctl delete cluster --wait`. El proceso confirmó la eliminación del grupo de nodos `workers` y del plano de control.
+
+Posteriormente, se verificó en la región `us-east-1`:
+
+- No aparecen clústeres EKS.
+- No aparecen instancias EC2 asociadas al clúster en estados activos o detenidos.
+- No aparecen stacks de CloudFormation relacionados en los estados consultados.
+- No aparecen volúmenes EBS con las etiquetas del clúster.
+- No aparecen balanceadores de carga ELBv2 ni ELB clásicos.
+
+Las evidencias de las comprobaciones anteriores y posteriores a la limpieza se encuentran en `evidencias/ie6-cleanup/`.
