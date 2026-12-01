@@ -1,0 +1,24 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: devops-observability
+  region: us-east-1
+  version: "1.36"
+
+iam:
+  serviceRoleARN: "REEMPLAZAR_CON_ARN_DEL_ROL_EKS_CLUSTER_EXISTENTE"
+
+managedNodeGroups:
+  - name: workers
+    instanceType: t3.medium
+    desiredCapacity: 2
+    minSize: 2
+    maxSize: 2
+    volumeSize: 30
+    iam:
+      instanceRoleARN: "REEMPLAZAR_CON_ARN_DEL_ROL_EKS_NODE_EXISTENTE"
+
+vpc:
+  nat:
+    gateway: Disable
